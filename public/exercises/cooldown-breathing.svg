@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="40" fill="#1a1613"/>
+  <circle cx="256" cy="256" r="146" fill="none" stroke="#8cc8ee" stroke-opacity="0.22" stroke-width="6"/>
+  <circle cx="256" cy="256" r="102" fill="none" stroke="#8cc8ee" stroke-opacity="0.45" stroke-width="8"/>
+  <circle cx="256" cy="256" r="56" fill="#8cc8ee" fill-opacity="0.18" stroke="#c9974a" stroke-width="6"/>
+  <path d="M180 256c24-28 50-28 76 0s52 28 76 0" fill="none" stroke="#f6f1ea" stroke-width="10" stroke-linecap="round"/>
+  <text x="256" y="446" text-anchor="middle" fill="#b5aa9d" font-family="system-ui, sans-serif" font-size="24" font-weight="600">Вдох 4 сек · Выдох 6 сек</text>
+</svg>

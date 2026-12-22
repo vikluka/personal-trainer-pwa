@@ -1,0 +1,31 @@
+node_modules/
+dist/
+.env
+.env.*
+*.local
+.DS_Store
+._*
+coverage/
+
+# Личные экспорты и резервные копии (никогда не коммитить!)
+backup-*.json
+*.backup.json
+personal-trainer-*.json
+program-*.json
+report-*.md
+*.log
+
+# Внутренняя проектная документация и локальные отчёты (остаются только на диске)
+/AGENTS.md
+/CLAUDE.md
+/GEMINI.md
+/PROJECT.md
+/REQUIREMENTS.md
+/RESEARCH.md
+/ARCHITECTURE.md
+/TRAINING_LOGIC.md
+/ROADMAP.md
+/PROGRESS.md
+/DECISIONS.md
+/Отчёт/
+/Отчёт/

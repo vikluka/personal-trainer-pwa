@@ -1,0 +1,3516 @@
+{
+  "version": 1,
+  "attribution": "Exercise data by RepDB (repdb.co)",
+  "exercises": [
+    {
+      "id": "warmup_cardio_easy",
+      "nameRu": "Лёгкая ходьба или разминка на дорожке",
+      "category": "warmup",
+      "difficulty": "easy",
+      "movementPattern": "cardio",
+      "equipment": "cardio_machine",
+      "primaryMuscles": [
+        "Сердце и сосуды",
+        "Ноги"
+      ],
+      "secondaryMuscles": [
+        "Кор"
+      ],
+      "contraindications": [],
+      "swapGroupId": "warmup_cardio",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/incline-treadmill-walk-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Включите комфортную скорость (3,5–4,5 км/ч) и небольшой или нулевой наклон.",
+        "Идите 5 минут ровно, свободно размахивая руками.",
+        "Держите спину прямой, не держитесь постоянно за поручни."
+      ],
+      "breathingRu": "Ровное свободное дыхание носом или носом и ртом.",
+      "mistakesRu": [
+        "Сразу ставить быстрый шаг или бег.",
+        "Сутулиться и опираться на поручни."
+      ],
+      "restHintRu": "Переход к суставной разминке"
+    },
+    {
+      "id": "warmup_thoracic_open",
+      "nameRu": "«Кошка–корова» (мобильность спины)",
+      "category": "warmup",
+      "difficulty": "easy",
+      "movementPattern": "mobility",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Позвоночник",
+        "Грудной отдел"
+      ],
+      "secondaryMuscles": [
+        "Поясница",
+        "Плечи"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "warmup_spine",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/cat-cow-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Встаньте на четвереньки на коврике: ладони под плечами, колени под тазом.",
+        "Плавно округлите спину вверх, опуская подбородок к груди.",
+        "Затем мягко прогнитесь в грудном отделе, раскрывая плечи. Сделайте 8–10 циклов."
+      ],
+      "breathingRu": "Вдох — мягкий прогиб, выдох — округление спины.",
+      "mistakesRu": [
+        "Резкие движения в пояснице.",
+        "Зажимать шею и поднимать плечи к ушам."
+      ],
+      "restHintRu": "Без отдыха"
+    },
+    {
+      "id": "warmup_hip_mobility",
+      "nameRu": "Перекаты таза 90/90 сидя",
+      "category": "warmup",
+      "difficulty": "easy",
+      "movementPattern": "mobility",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Тазобедренные суставы"
+      ],
+      "secondaryMuscles": [
+        "Ягодичные",
+        "Поясница"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "warmup_hips",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/90-90-switch-start.webp",
+        "end": "exercises/90-90-switch-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Сядьте на коврик, согните обе ноги под углом около 90°, при необходимости упритесь руками сзади.",
+        "Плавно переведите колени из одной стороны в другую.",
+        "Выполните 8–10 мягких повторов без боли."
+      ],
+      "breathingRu": "Спокойное дыхание, выдох на переходе.",
+      "mistakesRu": [
+        "Пружинить через боль в коленях.",
+        "Слишком сильно заваливать корпус."
+      ],
+      "restHintRu": "Без отдыха"
+    },
+    {
+      "id": "warmup_glute_bridge",
+      "nameRu": "Активация ягодиц: мост на полу",
+      "category": "warmup",
+      "difficulty": "easy",
+      "movementPattern": "hinge",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Ягодичные"
+      ],
+      "secondaryMuscles": [
+        "Задняя поверхность бедра",
+        "Кор"
+      ],
+      "contraindications": [],
+      "swapGroupId": "glute_hinge",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/glute-bridge-start.webp",
+        "end": "exercises/glute-bridge-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Лягте на спину, стопы на ширине таза, колени согнуты.",
+        "Напрягите ягодицы и плавно поднимите таз до прямой линии от плеч до колен.",
+        "Задержитесь на 1 секунду вверху и мягко опуститесь. Сделайте 10–12 раз."
+      ],
+      "breathingRu": "Выдох на подъёме таза, вдох при опускании.",
+      "mistakesRu": [
+        "Сильно прогибать поясницу в верхней точке.",
+        "Отрывать пятки от пола."
+      ],
+      "restHintRu": "Переход к силовой части"
+    },
+    {
+      "id": "leg_press_machine",
+      "nameRu": "Жим ногами в тренажёре",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "squat",
+      "equipment": "technogym_machine",
+      "primaryMuscles": [
+        "Квадрицепсы",
+        "Ягодичные"
+      ],
+      "secondaryMuscles": [
+        "Задняя поверхность бедра"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "quad_press",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/horizontal-leg-press-start.webp",
+        "end": "exercises/horizontal-leg-press-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Отрегулируйте сиденье Technogym так, чтобы в старте колени были согнуты примерно на 90°.",
+        "Поставьте стопы на ширину плеч в центр платформы, плотно прижмите спину и таз.",
+        "Плавно выжмите платформу, не выпрямляя колени до конца.",
+        "Контролируемо верните платформу обратно без стука плит."
+      ],
+      "breathingRu": "Выдох на жиме, вдох при сгибании ног.",
+      "mistakesRu": [
+        "Полностью «защёлкивать» колени вверху.",
+        "Отрывать поясницу и таз от спинки."
+      ],
+      "restHintRu": "1–2 мин по самочувствию"
+    },
+    {
+      "id": "goblet_squat_dumbbell",
+      "nameRu": "Приседание с гантелью у груди (кубковое)",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "squat",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "Квадрицепсы",
+        "Ягодичные"
+      ],
+      "secondaryMuscles": [
+        "Кор",
+        "Спина"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "quad_press",
+      "defaultStepKg": 2,
+      "media": {
+        "start": "exercises/db-goblet-squat-start.webp",
+        "end": "exercises/db-goblet-squat-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Возьмите лёгкую гантель двумя руками вертикально у груди, локти вниз.",
+        "Поставьте стопы чуть шире плеч, носки слегка развёрнуты.",
+        "Плавно присядьте, отводя таз назад и удерживая ровную спину.",
+        "Опираясь на всю стопу, спокойно вернитесь вверх."
+      ],
+      "breathingRu": "Вдох на приседании, выдох на подъёме.",
+      "mistakesRu": [
+        "Заваливать колени внутрь.",
+        "Отрывать пятки от пола."
+      ],
+      "restHintRu": "1,5–2 мин по самочувствию"
+    },
+    {
+      "id": "leg_extension_machine",
+      "nameRu": "Разгибание ног сидя в тренажёре",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "isolation",
+      "equipment": "technogym_machine",
+      "primaryMuscles": [
+        "Квадрицепсы"
+      ],
+      "secondaryMuscles": [],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "quad_iso",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/leg-extension-start.webp",
+        "end": "exercises/leg-extension-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Совместите ось вращения тренажёра с уровнем коленей; валик — над стопой.",
+        "Возьмитесь за боковые ручки и плотно прижмите спину.",
+        "Плавно выпрямите ноги до лёгкой задержки вверху.",
+        "Медленно опустите валик вниз, не бросая вес."
+      ],
+      "breathingRu": "Выдох при выпрямлении, вдох при опускании.",
+      "mistakesRu": [
+        "Рывком забрасывать ноги вверх.",
+        "Отрывать таз от сиденья."
+      ],
+      "restHintRu": "1–1,5 мин по самочувствию"
+    },
+    {
+      "id": "seated_leg_curl_machine",
+      "nameRu": "Сгибание ног сидя в тренажёре",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "isolation",
+      "equipment": "technogym_machine",
+      "primaryMuscles": [
+        "Задняя поверхность бедра"
+      ],
+      "secondaryMuscles": [
+        "Икроножные"
+      ],
+      "contraindications": [],
+      "swapGroupId": "hamstring_iso",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/seated-leg-curl-start.webp",
+        "end": "exercises/seated-leg-curl-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Отрегулируйте спинку и верхний прижимной валик так, чтобы колени совпадали с осью тренажёра.",
+        "Положите голени на нижний валик, носки направьте чуть на себя.",
+        "Плавно согните ноги вниз и назад под сиденье.",
+        "Контролируемо верните ноги в исходное положение."
+      ],
+      "breathingRu": "Выдох при сгибании, вдох на возврате.",
+      "mistakesRu": [
+        "Слишком быстрый возврат с ударом плит.",
+        "Скруглять поясницу."
+      ],
+      "restHintRu": "1–1,5 мин по самочувствию"
+    },
+    {
+      "id": "hip_thrust_machine",
+      "nameRu": "Ягодичный мост (с весом / в тренажёре)",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "hinge",
+      "equipment": "technogym_machine",
+      "primaryMuscles": [
+        "Ягодичные"
+      ],
+      "secondaryMuscles": [
+        "Задняя поверхность бедра",
+        "Кор"
+      ],
+      "contraindications": [],
+      "swapGroupId": "glute_hinge",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/hip-thrust-start.webp",
+        "end": "exercises/hip-thrust-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Упритесь лопатками в опору, стопы поставьте на ширину таза (вверху голень почти вертикальна).",
+        "Зафиксируйте ремень или мягкий валик на линии таза.",
+        "Напрягая ягодицы, выжмите таз вверх до ровной линии корпуса.",
+        "Сделайте паузу 1 секунду вверху и плавно опуститесь."
+      ],
+      "breathingRu": "Выдох на подъёме таза, вдох при опускании.",
+      "mistakesRu": [
+        "Запрокидывать голову назад.",
+        "Переразгибать поясницу вместо сжатия ягодиц."
+      ],
+      "restHintRu": "1,5–2 мин по самочувствию"
+    },
+    {
+      "id": "glute_bridge_bodyweight",
+      "nameRu": "Ягодичный мост на полу",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "hinge",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Ягодичные"
+      ],
+      "secondaryMuscles": [
+        "Задняя поверхность бедра",
+        "Кор"
+      ],
+      "contraindications": [],
+      "swapGroupId": "glute_hinge",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/glute-bridge-start.webp",
+        "end": "exercises/glute-bridge-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Лягте на спину на коврик, согните колени и поставьте стопы на ширину таза.",
+        "Сдавите ягодицы и поднимите таз вверх до прямой линии.",
+        "Задержитесь на 1–2 секунды и плавно опустите таз."
+      ],
+      "breathingRu": "Выдох на подъёме, вдох при опускании.",
+      "mistakesRu": [
+        "Толкаться только поясницей.",
+        "Ставить стопы слишком далеко от таза."
+      ],
+      "restHintRu": "1–1,5 мин по самочувствию"
+    },
+    {
+      "id": "hip_abduction_machine",
+      "nameRu": "Разведение бёдер сидя в тренажёре",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "isolation",
+      "equipment": "technogym_machine",
+      "primaryMuscles": [
+        "Средняя и малая ягодичные"
+      ],
+      "secondaryMuscles": [
+        "Внешняя поверхность бедра"
+      ],
+      "contraindications": [],
+      "swapGroupId": "hip_abduction",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/hip-abduction-start.webp",
+        "end": "exercises/hip-abduction-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Сядьте ровно, прижмите поясницу к спинке или слегка наклоните корпус вперёд.",
+        "Плавно разведите колени в стороны за счёт работы ягодиц.",
+        "Задержитесь на мгновение и спокойно сведите обратно."
+      ],
+      "breathingRu": "Выдох на разведении, вдох при сведении.",
+      "mistakesRu": [
+        "Раскачивать корпус рывком.",
+        "Бросать плиты обратно."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "hip_adduction_machine",
+      "nameRu": "Сведение бёдер сидя в тренажёре",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "isolation",
+      "equipment": "technogym_machine",
+      "primaryMuscles": [
+        "Приводящие мышцы бедра"
+      ],
+      "secondaryMuscles": [],
+      "contraindications": [],
+      "swapGroupId": "hip_adduction",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/hip-adduction-start.webp",
+        "end": "exercises/hip-adduction-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Выберите комфортный угол раскрытия подушек без боли.",
+        "Плавно сведите бёдра вместе.",
+        "Контролируемо верните их в исходное положение."
+      ],
+      "breathingRu": "Выдох на сведении, вдох на раскрытии.",
+      "mistakesRu": [
+        "Ставить слишком широкую амплитуду с рывком.",
+        "Сутулить плечи."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "clamshell_bodyweight",
+      "nameRu": "«Ракушка» лёжа на боку",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "isolation",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Средняя ягодичная"
+      ],
+      "secondaryMuscles": [
+        "Стабилизаторы таза"
+      ],
+      "contraindications": [],
+      "swapGroupId": "hip_abduction",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/clamshells-start.webp",
+        "end": "exercises/clamshells-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Лягте на бок, колени согнуты под углом 45°, пятки вместе.",
+        "Не разворачивая таз назад, плавно поднимите верхнее колено.",
+        "Сделайте подход на одну сторону, затем на другую."
+      ],
+      "breathingRu": "Выдох при подъёме колена, вдох при опускании.",
+      "mistakesRu": [
+        "Заваливать таз назад.",
+        "Спешить и делать рывками."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "romanian_deadlift_dumbbell",
+      "nameRu": "Румынская тяга с гантелями",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "hinge",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "Задняя поверхность бедра",
+        "Ягодичные"
+      ],
+      "secondaryMuscles": [
+        "Разгибатели спины",
+        "Хват"
+      ],
+      "contraindications": [
+        "back"
+      ],
+      "swapGroupId": "hinge_posterior",
+      "defaultStepKg": 2,
+      "media": {
+        "start": "exercises/dumbbell-romanian-deadlift-start.webp",
+        "end": "exercises/dumbbell-romanian-deadlift-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Держите гантели вдоль бёдер, колени слегка мягкие, плечи опущены.",
+        "Отводите таз назад, скользя гантелями близко к ногам с идеально ровной спиной.",
+        "Остановитесь на середине голени (при лёгком натяжении задней поверхности бедра).",
+        "Напрягите ягодицы и плавно вернитесь в стойку."
+      ],
+      "breathingRu": "Вдох на наклоне, выдох на подъёме.",
+      "mistakesRu": [
+        "Округлять поясницу.",
+        "Уводить гантели далеко вперёд от ног."
+      ],
+      "restHintRu": "1,5–2 мин по самочувствию"
+    },
+    {
+      "id": "reverse_lunge_supported",
+      "nameRu": "Обратный выпад на месте",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "lunge",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Квадрицепсы",
+        "Ягодичные"
+      ],
+      "secondaryMuscles": [
+        "Стабилизаторы кора"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "unilateral_leg",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/bodyweight-reverse-lunge-start.webp",
+        "end": "exercises/bodyweight-reverse-lunge-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Встаньте ровно; при необходимости придерживайтесь рукой за стойку.",
+        "Сделайте плавный шаг назад и опуститесь, сгибая оба колена.",
+        "Оттолкнитесь передней стопой и вернитесь в исходную позицию."
+      ],
+      "breathingRu": "Вдох при шаге вниз, выдох при возврате.",
+      "mistakesRu": [
+        "Бить задним коленом о пол.",
+        "Терять равновесие из-за слишком узкого шага."
+      ],
+      "restHintRu": "1,5 мин по самочувствию"
+    },
+    {
+      "id": "back_extension_gentle",
+      "nameRu": "Разгибание спины в тренажёре (мягкая гиперэкстензия)",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "hinge",
+      "equipment": "technogym_machine",
+      "primaryMuscles": [
+        "Разгибатели спины"
+      ],
+      "secondaryMuscles": [
+        "Ягодичные",
+        "Задняя поверхность бедра"
+      ],
+      "contraindications": [
+        "back"
+      ],
+      "swapGroupId": "hinge_posterior",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/machine-back-extension-start.webp",
+        "end": "exercises/machine-back-extension-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Настройте высоту валика так, чтобы он удобно упирался в верхнюю часть спины.",
+        "Плавно наклонитесь вперёд с прямой спиной.",
+        "Спокойно разогнитесь до нейтральной линии без сильного переразгибания назад."
+      ],
+      "breathingRu": "Вдох вперёд, выдох при разгибании.",
+      "mistakesRu": [
+        "Сильно прогибаться назад в конечной точке.",
+        "Делать рывки шеей."
+      ],
+      "restHintRu": "1–1,5 мин по самочувствию"
+    },
+    {
+      "id": "lat_pulldown_machine",
+      "nameRu": "Тяга верхнего блока к груди",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "pull_v",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "Широчайшие мышцы спины"
+      ],
+      "secondaryMuscles": [
+        "Бицепс",
+        "Задние дельты"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "vertical_pull",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/lat-pulldown-start.webp",
+        "end": "exercises/lat-pulldown-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Зафиксируйте бёдра валиком, возьмите рукоять чуть шире плеч.",
+        "Опустите плечи вниз и слегка отклоните корпус (не раскачиваясь).",
+        "Тяните рукоять к верхней части груди, сводя лопатки.",
+        "Медленно выпрямите руки вверх, не бросая блок."
+      ],
+      "breathingRu": "Выдох на тяге вниз, вдох при подъёме рук.",
+      "mistakesRu": [
+        "Тянуть рукоять за голову.",
+        "Раскачиваться всем корпусом назад."
+      ],
+      "restHintRu": "1,5–2 мин по самочувствию"
+    },
+    {
+      "id": "seated_cable_row",
+      "nameRu": "Горизонтальная тяга блока сидя",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "pull_h",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "Середина спины",
+        "Широчайшие"
+      ],
+      "secondaryMuscles": [
+        "Бицепс",
+        "Задние дельты"
+      ],
+      "contraindications": [
+        "back"
+      ],
+      "swapGroupId": "horizontal_pull",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/seated-cable-row-start.webp",
+        "end": "exercises/seated-cable-row-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Сядьте ровно, колени слегка согнуты, грудь раскрыта.",
+        "Тяните рукоять к нижней части живота, ведя локти близко к корпусу.",
+        "В конце сведите лопатки на 1 секунду.",
+        "Плавно верните руки вперёд, не округляя поясницу."
+      ],
+      "breathingRu": "Выдох на тяге к себе, вдох при возврате.",
+      "mistakesRu": [
+        "Заваливаться назад рывком.",
+        "Поднимать плечи к ушам."
+      ],
+      "restHintRu": "1,5–2 мин по самочувствию"
+    },
+    {
+      "id": "leverage_row_supported",
+      "nameRu": "Тяга в тренажёре с упором в грудь",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "pull_h",
+      "equipment": "technogym_machine",
+      "primaryMuscles": [
+        "Спина",
+        "Ромбовидные"
+      ],
+      "secondaryMuscles": [
+        "Бицепс",
+        "Задние дельты"
+      ],
+      "contraindications": [],
+      "swapGroupId": "horizontal_pull",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/chest-supported-machine-row-start.webp",
+        "end": "exercises/chest-supported-machine-row-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Отрегулируйте сиденье и подушку под грудь для удобной опоры.",
+        "Возьмитесь за рукояти и потяните их к корпусу, сводя лопатки.",
+        "Плавно верните руки вперёд, контролируя вес."
+      ],
+      "breathingRu": "Выдох на тяге, вдох на возврате.",
+      "mistakesRu": [
+        "Отрывать грудь от подушки.",
+        "Дёргать плечами вверх."
+      ],
+      "restHintRu": "1,5–2 мин по самочувствию"
+    },
+    {
+      "id": "dumbbell_row_supported",
+      "nameRu": "Тяга гантелей лёжа грудью на скамье",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "pull_h",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "Спина",
+        "Широчайшие"
+      ],
+      "secondaryMuscles": [
+        "Бицепс",
+        "Задние дельты"
+      ],
+      "contraindications": [],
+      "swapGroupId": "horizontal_pull",
+      "defaultStepKg": 2,
+      "media": {
+        "start": "exercises/chest-supported-db-row-start.webp",
+        "end": "exercises/chest-supported-db-row-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Поставьте скамью под небольшим углом и лягте грудью на опору.",
+        "Тяните гантели локтями назад и вверх к линии рёбер.",
+        "Плавно опустите руки вниз до лёгкого растяжения спины."
+      ],
+      "breathingRu": "Выдох на подъёме гантелей, вдох при опускании.",
+      "mistakesRu": [
+        "Поднимать голову и напрягать шею.",
+        "Разводить локти слишком широко без контроля."
+      ],
+      "restHintRu": "1,5 мин по самочувствию"
+    },
+    {
+      "id": "chest_press_machine",
+      "nameRu": "Жим от груди в тренажёре",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "push_h",
+      "equipment": "technogym_machine",
+      "primaryMuscles": [
+        "Грудные"
+      ],
+      "secondaryMuscles": [
+        "Передние дельты",
+        "Трицепс"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "chest_press",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/chest-press-machine-start.webp",
+        "end": "exercises/chest-press-machine-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Отрегулируйте сиденье так, чтобы рукояти находились на уровне середины груди.",
+        "Прижмите лопатки к спинке и опустите плечи вниз.",
+        "Плавно выжмите рукояти вперёд, не блокируя локти резко.",
+        "Контролируемо верните руки назад."
+      ],
+      "breathingRu": "Выдох на жиме вперёд, вдох при возврате.",
+      "mistakesRu": [
+        "Отрывать лопатки и плечи от спинки.",
+        "Задирать плечи к ушам."
+      ],
+      "restHintRu": "1,5–2 мин по самочувствию"
+    },
+    {
+      "id": "dumbbell_chest_press",
+      "nameRu": "Жим гантелей лёжа на скамье",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "push_h",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "Грудные"
+      ],
+      "secondaryMuscles": [
+        "Передние дельты",
+        "Трицепс"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "chest_press",
+      "defaultStepKg": 2,
+      "media": {
+        "start": "exercises/db-bench-press-start.webp",
+        "end": "exercises/db-bench-press-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Лягте на скамью, стопы уверенно на полу, лопатки слегка сведены.",
+        "Опустите гантели по бокам груди (локти примерно под 45° к корпусу).",
+        "Плавно выжмите гантели вверх без стука друг о друга."
+      ],
+      "breathingRu": "Вдох при опускании, выдох на жиме.",
+      "mistakesRu": [
+        "Разводить локти строго в линию с плечами.",
+        "Прогибать поясницу слишком высоко."
+      ],
+      "restHintRu": "1,5–2 мин по самочувствию"
+    },
+    {
+      "id": "pec_deck_machine",
+      "nameRu": "Сведение рук в тренажёре («бабочка»)",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "isolation",
+      "equipment": "technogym_machine",
+      "primaryMuscles": [
+        "Грудные"
+      ],
+      "secondaryMuscles": [
+        "Передние дельты"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "chest_fly",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/pec-deck-start.webp",
+        "end": "exercises/pec-deck-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Отрегулируйте сиденье так, чтобы локти были на уровне середины груди.",
+        "Держите спину прижатой и слегка согнутые локти.",
+        "Плавно сведите руки перед собой и спокойно верните в исходную точку."
+      ],
+      "breathingRu": "Выдох на сведении, вдох при раскрытии.",
+      "mistakesRu": [
+        "Слишком сильно уводить руки за линию спины.",
+        "Делать рывок."
+      ],
+      "restHintRu": "1–1,5 мин по самочувствию"
+    },
+    {
+      "id": "dumbbell_fly",
+      "nameRu": "Разведение гантелей лёжа",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "isolation",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "Грудные"
+      ],
+      "secondaryMuscles": [
+        "Передние дельты"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "chest_fly",
+      "defaultStepKg": 2,
+      "media": {
+        "start": "exercises/db-fly-start.webp",
+        "end": "exercises/db-fly-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Лягте на скамью с лёгкими гантелями, локти слегка согнуты.",
+        "Медленно разведите руки в стороны до приятного натяжения в груди.",
+        "Сведите руки обратно по широкой дуге."
+      ],
+      "breathingRu": "Вдох при разведении, выдох при сведении.",
+      "mistakesRu": [
+        "Брать слишком тяжёлый вес.",
+        "Проваливать локти ниже комфортной точки."
+      ],
+      "restHintRu": "1–1,5 мин по самочувствию"
+    },
+    {
+      "id": "shoulder_press_machine",
+      "nameRu": "Жим вверх в тренажёре для плеч",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "push_v",
+      "equipment": "technogym_machine",
+      "primaryMuscles": [
+        "Передние и средние дельты"
+      ],
+      "secondaryMuscles": [
+        "Трицепс"
+      ],
+      "contraindications": [
+        "shoulders",
+        "neck"
+      ],
+      "swapGroupId": "shoulder_work",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/machine-shoulder-press-start.webp",
+        "end": "exercises/machine-shoulder-press-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Отрегулируйте сиденье: рукояти на уровне плеч или чуть выше.",
+        "Прижмите спину, плавно выжмите рукояти вверх, не зажимая шею.",
+        "Спокойно опустите обратно до комфортного уровня."
+      ],
+      "breathingRu": "Выдох на жиме вверх, вдох при опускании.",
+      "mistakesRu": [
+        "Сильно прогибать поясницу.",
+        "Поднимать плечи к ушам."
+      ],
+      "restHintRu": "1–1,5 мин по самочувствию"
+    },
+    {
+      "id": "dumbbell_lateral_raise",
+      "nameRu": "Отведение гантелей в стороны",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "isolation",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "Средние дельты"
+      ],
+      "secondaryMuscles": [
+        "Трапеции"
+      ],
+      "contraindications": [],
+      "swapGroupId": "shoulder_work",
+      "defaultStepKg": 1,
+      "media": {
+        "start": "exercises/lateral-raise-start.webp",
+        "end": "exercises/lateral-raise-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Возьмите лёгкие гантели, встаньте ровно, локти чуть мягкие.",
+        "Плавно поднимите руки в стороны примерно до уровня плеч.",
+        "Медленно опустите вниз, не роняя."
+      ],
+      "breathingRu": "Выдох на подъёме, вдох при опускании.",
+      "mistakesRu": [
+        "Раскачивать корпус, чтобы забросить вес.",
+        "Поднимать руки выше плеч."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "triceps_pushdown_cable",
+      "nameRu": "Разгибание рук на верхнем блоке (трицепс)",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "isolation",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "Трицепс"
+      ],
+      "secondaryMuscles": [],
+      "contraindications": [],
+      "swapGroupId": "arms_iso",
+      "defaultStepKg": 2.5,
+      "media": {
+        "start": "exercises/tricep-pushdown-start.webp",
+        "end": "exercises/tricep-pushdown-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Встаньте лицом к блоку, прижмите локти к бокам.",
+        "На выдохе разогните руки вниз, не двигая плечами.",
+        "Плавно верните предплечья до угла примерно 90°."
+      ],
+      "breathingRu": "Выдох на разгибании вниз, вдох при возврате.",
+      "mistakesRu": [
+        "Уводить локти вперёд/назад.",
+        "Наклоняться всем телом на рукоять."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "dumbbell_biceps_curl",
+      "nameRu": "Сгибание рук с гантелями (бицепс)",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "isolation",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "Бицепс"
+      ],
+      "secondaryMuscles": [
+        "Предплечья"
+      ],
+      "contraindications": [],
+      "swapGroupId": "arms_iso",
+      "defaultStepKg": 1,
+      "media": {
+        "start": "exercises/bicep-curl-start.webp",
+        "end": "exercises/bicep-curl-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Встаньте ровно, гантели вдоль бёдер, локти у корпуса.",
+        "Плавно согните руки к плечам без раскачки спины.",
+        "Контролируемо опустите гантели вниз."
+      ],
+      "breathingRu": "Выдох на подъёме, вдох при опускании.",
+      "mistakesRu": [
+        "Помогать поясницей.",
+        "Выводить локти сильно вперёд."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "dead_bug",
+      "nameRu": "«Мёртвый жук» (устойчивый кор)",
+      "category": "core",
+      "difficulty": "easy",
+      "movementPattern": "core",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Глубокие мышцы пресса",
+        "Кор"
+      ],
+      "secondaryMuscles": [
+        "Стабилизаторы поясницы"
+      ],
+      "contraindications": [],
+      "swapGroupId": "core_stability",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/dead-bug-start.webp",
+        "end": "exercises/dead-bug-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Лягте на спину, поясница мягко прижата к коврику, руки вверх, колени под 90°.",
+        "Плавно опустите противоположные руку и ногу, сохраняя спину прижатой.",
+        "Вернитесь в центр и повторите на другую сторону."
+      ],
+      "breathingRu": "Выдох при выпрямлении руки и ноги, вдох на возврате.",
+      "mistakesRu": [
+        "Отрывать поясницу от пола.",
+        "Задерживать дыхание."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "bird_dog",
+      "nameRu": "«Птица–собака» (спина и баланс)",
+      "category": "core",
+      "difficulty": "easy",
+      "movementPattern": "core",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Кор",
+        "Разгибатели спины"
+      ],
+      "secondaryMuscles": [
+        "Ягодичные",
+        "Плечи"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "core_stability",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/bird-dog-hold-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Встаньте на четвереньки, спина нейтральная, взгляд в пол.",
+        "Одновременно вытяните правую руку вперёд и левую ногу назад без перекоса таза.",
+        "Удержите 2 секунды и смените сторону."
+      ],
+      "breathingRu": "Спокойный ровный вдох и выдох на удержании.",
+      "mistakesRu": [
+        "Прогибать поясницу.",
+        "Поднимать ногу слишком высоко."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "abs_crunch_machine",
+      "nameRu": "Скручивания на блоке / в тренажёре для пресса",
+      "category": "core",
+      "difficulty": "easy",
+      "movementPattern": "core",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "Прямая мышца живота"
+      ],
+      "secondaryMuscles": [
+        "Косые мышцы"
+      ],
+      "contraindications": [
+        "back"
+      ],
+      "swapGroupId": "core_flexion",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/cable-crunch-start.webp",
+        "end": "exercises/cable-crunch-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Сядьте в тренажёр ABS или встаньте у блока, удерживая рукоять у плеч.",
+        "Мягко скрутите корпус, приближая рёбра к тазу.",
+        "Плавно вернитесь в стартовое положение без рывка."
+      ],
+      "breathingRu": "Выдох на скручивании, вдох на возврате.",
+      "mistakesRu": [
+        "Тянуть вес руками или шеей вместо пресса.",
+        "Сгибать спину рывком."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "plank_classic",
+      "nameRu": "Планка на прямых руках",
+      "category": "core",
+      "difficulty": "medium",
+      "movementPattern": "core",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Кор",
+        "Пресс"
+      ],
+      "secondaryMuscles": [
+        "Плечи",
+        "Ягодичные"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "core_stability",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/high-plank-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Ладони точно под плечами, тело — одна ровная линия от макушки до пяток.",
+        "Напрягите пресс и ягодицы, удерживайте позу комфортное время.",
+        "Если тяжело — перейдите на опору ладонями о скамью."
+      ],
+      "breathingRu": "Ровное дыхание без задержек.",
+      "mistakesRu": [
+        "Проваливать поясницу вниз.",
+        "Задирать таз вверх."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "treadmill",
+      "nameRu": "Беговая дорожка (ходьба / в горку)",
+      "category": "cardio",
+      "difficulty": "easy",
+      "movementPattern": "cardio",
+      "equipment": "cardio_machine",
+      "primaryMuscles": [
+        "Сердце и сосуды",
+        "Ноги"
+      ],
+      "secondaryMuscles": [
+        "Ягодичные"
+      ],
+      "contraindications": [],
+      "swapGroupId": "cardio_main",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/incline-treadmill-walk-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Подберите комфортную скорость (обычно 4,5–5,5 км/ч) и небольшой наклон 1–4%.",
+        "Ориентир — можно говорить короткими фразами без сильной одышки.",
+        "В конце сбавьте темп на 1–2 минуты."
+      ],
+      "breathingRu": "Свободное ритмичное дыхание.",
+      "mistakesRu": [
+        "Висеть на поручнях при ходьбе в горку."
+      ],
+      "restHintRu": "Переход к заминке"
+    },
+    {
+      "id": "elliptical",
+      "nameRu": "Эллиптический тренажёр",
+      "category": "cardio",
+      "difficulty": "easy",
+      "movementPattern": "cardio",
+      "equipment": "cardio_machine",
+      "primaryMuscles": [
+        "Сердце и сосуды",
+        "Ноги"
+      ],
+      "secondaryMuscles": [
+        "Руки",
+        "Ягодичные"
+      ],
+      "contraindications": [],
+      "swapGroupId": "cardio_main",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/elliptical-trainer-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Встаньте уверенно, спина прямая, стопы полностью прижаты к платформам.",
+        "Двигайтесь плавно без ударной нагрузки на колени.",
+        "Держите ровный уровень сопротивления."
+      ],
+      "breathingRu": "Спокойное ритмичное дыхание.",
+      "mistakesRu": [
+        "Отрывать пятки от педалей.",
+        "Ставить слишком высокое сопротивление на старте."
+      ],
+      "restHintRu": "Переход к заминке"
+    },
+    {
+      "id": "bike_upright",
+      "nameRu": "Вертикальный велотренажёр",
+      "category": "cardio",
+      "difficulty": "easy",
+      "movementPattern": "cardio",
+      "equipment": "cardio_machine",
+      "primaryMuscles": [
+        "Сердце и сосуды",
+        "Квадрицепсы"
+      ],
+      "secondaryMuscles": [
+        "Икроножные"
+      ],
+      "contraindications": [],
+      "swapGroupId": "cardio_main",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/stationary-bike-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Отрегулируйте седло на уровень таза: в нижней точке колено слегка согнуто.",
+        "Крутите педали ровно, без сильной тряски.",
+        "Выберите комфортный уровень сопротивления."
+      ],
+      "breathingRu": "Ровное дыхание без спешки.",
+      "mistakesRu": [
+        "Слишком низкое седло (перегружает колени)."
+      ],
+      "restHintRu": "Переход к заминке"
+    },
+    {
+      "id": "bike_recumbent",
+      "nameRu": "Горизонтальный велотренажёр (с опорой спины)",
+      "category": "cardio",
+      "difficulty": "easy",
+      "movementPattern": "cardio",
+      "equipment": "cardio_machine",
+      "primaryMuscles": [
+        "Сердце и сосуды",
+        "Ноги"
+      ],
+      "secondaryMuscles": [
+        "Ягодичные"
+      ],
+      "contraindications": [],
+      "swapGroupId": "cardio_main",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/stationary-bike-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Подвиньте сиденье так, чтобы нога в дальней точке была слегка согнута.",
+        "Прижмите спину к спинке и крутите педали в спокойном ритме.",
+        "Отличный мягкий вариант для спины и коленей."
+      ],
+      "breathingRu": "Спокойное дыхание.",
+      "mistakesRu": [
+        "Полностью выпрямлять колени на каждом обороте."
+      ],
+      "restHintRu": "Переход к заминке"
+    },
+    {
+      "id": "stepper",
+      "nameRu": "Степпер / лестница",
+      "category": "cardio",
+      "difficulty": "medium",
+      "movementPattern": "cardio",
+      "equipment": "cardio_machine",
+      "primaryMuscles": [
+        "Сердце и сосуды",
+        "Ягодичные",
+        "Ноги"
+      ],
+      "secondaryMuscles": [
+        "Икроножные"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "cardio_main",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/stair-climber-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Ставьте всю стопу на ступень, держите корпус ровно.",
+        "Начинайте с невысокой скорости, едва касаясь поручней для баланса."
+      ],
+      "breathingRu": "Глубокое ровное дыхание.",
+      "mistakesRu": [
+        "Сильно опираться руками на поручни.",
+        "Слишком короткие быстрые шаги."
+      ],
+      "restHintRu": "Переход к заминке"
+    },
+    {
+      "id": "rower",
+      "nameRu": "Гребной тренажёр",
+      "category": "cardio",
+      "difficulty": "medium",
+      "movementPattern": "cardio",
+      "equipment": "cardio_machine",
+      "primaryMuscles": [
+        "Всё тело",
+        "Спина",
+        "Ноги"
+      ],
+      "secondaryMuscles": [
+        "Руки",
+        "Кор"
+      ],
+      "contraindications": [
+        "back"
+      ],
+      "swapGroupId": "cardio_main",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/rowing-machine-start.webp",
+        "end": "exercises/rowing-machine-peak.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Закрепите стопы, держите спину прямой.",
+        "Оттолкнитесь ногами → слегка отклоните корпус → подтяните рукоять к нижним рёбрам.",
+        "Возвращайтесь в обратном порядке: руки → корпус → ноги."
+      ],
+      "breathingRu": "Выдох на гребке, вдох на возврате.",
+      "mistakesRu": [
+        "Округлять поясницу.",
+        "Тянуть сначала руками вместо ног."
+      ],
+      "restHintRu": "Переход к заминке"
+    },
+    {
+      "id": "cooldown_chest",
+      "nameRu": "Растяжка грудных мышц в опоре",
+      "category": "cooldown",
+      "difficulty": "easy",
+      "movementPattern": "stretch",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Грудные"
+      ],
+      "secondaryMuscles": [
+        "Передние дельты"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "stretch_upper",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/doorway-chest-stretch-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Обопритесь предплечьем о стойку или дверной косяк.",
+        "Сделайте мягкий шаг вперёд до приятного растяжения в груди (без боли).",
+        "Удержите 20–30 секунд на каждую сторону."
+      ],
+      "breathingRu": "Медленное глубокое дыхание.",
+      "mistakesRu": [
+        "Тянуть до резкой боли в плече."
+      ],
+      "restHintRu": "Без отдыха"
+    },
+    {
+      "id": "cooldown_hip_flexor",
+      "nameRu": "Растяжка сгибателей бедра",
+      "category": "cooldown",
+      "difficulty": "easy",
+      "movementPattern": "stretch",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Сгибатели бедра"
+      ],
+      "secondaryMuscles": [
+        "Квадрицепс"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "stretch_lower",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/kneeling-hip-flexor-stretch-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Встаньте в мягкий полуприсед или на одно колено на коврике.",
+        "Слегка подайте таз вперёд, держа спину прямой.",
+        "Удержите 20–30 секунд на каждую сторону (особенно полезно после сидячей работы)."
+      ],
+      "breathingRu": "Спокойные длинные выдохи.",
+      "mistakesRu": [
+        "Сильно прогибать поясницу."
+      ],
+      "restHintRu": "Без отдыха"
+    },
+    {
+      "id": "cooldown_hamstring",
+      "nameRu": "Растяжка задней поверхности бедра",
+      "category": "cooldown",
+      "difficulty": "easy",
+      "movementPattern": "stretch",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Задняя поверхность бедра"
+      ],
+      "secondaryMuscles": [
+        "Икроножные"
+      ],
+      "contraindications": [],
+      "swapGroupId": "stretch_lower",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/bench-hamstring-stretch-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Положите пятку на невысокую скамью или опору.",
+        "С прямой спиной мягко наклонитесь вперёд до комфортного натяжения.",
+        "Удержите 20–30 секунд на каждую ногу."
+      ],
+      "breathingRu": "Ровное спокойное дыхание.",
+      "mistakesRu": [
+        "Сильно округлять спину, чтобы дотянуться ниже."
+      ],
+      "restHintRu": "Без отдыха"
+    },
+    {
+      "id": "cooldown_breathing",
+      "nameRu": "Спокойное дыхание (восстановление пульса)",
+      "category": "cooldown",
+      "difficulty": "easy",
+      "movementPattern": "stretch",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Диафрагма",
+        "Расслабление"
+      ],
+      "secondaryMuscles": [],
+      "contraindications": [],
+      "swapGroupId": "stretch_breathing",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/cooldown-breathing.svg",
+        "source": "custom_svg"
+      },
+      "stepsRu": [
+        "Встаньте или сядьте удобно, опустите плечи.",
+        "Вдох носом на 4 счёта — спокойный длинный выдох ртом на 6 счётов.",
+        "Сделайте 6–8 циклов и завершите тренировку."
+      ],
+      "breathingRu": "Длинный плавный выдох замедляет пульс.",
+      "mistakesRu": [
+        "Поднимать плечи при вдохе."
+      ],
+      "restHintRu": "Тренировка завершена!"
+    },
+    {
+      "id": "warmup_band_pull_apart",
+      "nameRu": "Разведение резинки перед грудью",
+      "category": "warmup",
+      "difficulty": "easy",
+      "movementPattern": "mobility",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Задние дельты",
+        "Ромбовидные"
+      ],
+      "secondaryMuscles": [
+        "Трапеции"
+      ],
+      "contraindications": [],
+      "swapGroupId": "warmup_shoulders",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/band-pull-apart-start.webp",
+        "source": "repdb",
+        "end": "exercises/band-pull-apart-peak.webp"
+      },
+      "stepsRu": [
+        "Возьмите лёгкую резинку на ширине плеч, руки прямые.",
+        "Плавно разведите руки в стороны, сводя лопатки.",
+        "Спокойно вернитесь вперёд (12–15 раз)."
+      ],
+      "breathingRu": "Выдох на разведении, вдох на возврате.",
+      "mistakesRu": [
+        "Поднимать плечи к ушам.",
+        "Прогибать поясницу."
+      ],
+      "restHintRu": "Без отдыха"
+    },
+    {
+      "id": "warmup_shoulder_ext_rot",
+      "nameRu": "Вращение плеча наружу с резинкой",
+      "category": "warmup",
+      "difficulty": "easy",
+      "movementPattern": "mobility",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Ротаторы плеча"
+      ],
+      "secondaryMuscles": [
+        "Задние дельты"
+      ],
+      "contraindications": [],
+      "swapGroupId": "warmup_shoulders",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/band-shoulder-external-rotation-start.webp",
+        "source": "repdb",
+        "end": "exercises/band-shoulder-external-rotation-peak.webp"
+      },
+      "stepsRu": [
+        "Прижмите локоть к боку под углом 90°.",
+        "Плавно отведите предплечье наружу, удерживая локоть на месте.",
+        "Сделайте 10–12 раз на каждую руку."
+      ],
+      "breathingRu": "Спокойное ровное дыхание.",
+      "mistakesRu": [
+        "Отрывать локоть от корпуса."
+      ],
+      "restHintRu": "Без отдыха"
+    },
+    {
+      "id": "warmup_downward_dog",
+      "nameRu": "«Собака мордой вниз» (мягкая мобилизация)",
+      "category": "warmup",
+      "difficulty": "easy",
+      "movementPattern": "mobility",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Задняя поверхность бедра",
+        "Плечи"
+      ],
+      "secondaryMuscles": [
+        "Позвоночник",
+        "Икры"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "warmup_spine",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/downward-dog-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Из упора на четвереньки поднимите таз вверх и назад.",
+        "Слегка согните колени, вытяните спину.",
+        "Удержите 15–20 секунд или мягко попереминайтесь стопами."
+      ],
+      "breathingRu": "Глубокое ровное дыхание.",
+      "mistakesRu": [
+        "Зажимать шею плечами."
+      ],
+      "restHintRu": "Без отдыха"
+    },
+    {
+      "id": "warmup_inchworm",
+      "nameRu": "«Гусеница» (шаг руками в упор)",
+      "category": "warmup",
+      "difficulty": "medium",
+      "movementPattern": "mobility",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Кор",
+        "Задняя поверхность бедра"
+      ],
+      "secondaryMuscles": [
+        "Плечи"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "warmup_spine",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/inchworm-start.webp",
+        "source": "repdb",
+        "end": "exercises/inchworm-peak.webp"
+      },
+      "stepsRu": [
+        "Из стойки наклонитесь к полу (колени можно слегка согнуть).",
+        "Пройдите руками вперёд до ровной планки.",
+        "Вернитесь руками назад к стопам (5–6 повторов)."
+      ],
+      "breathingRu": "Спокойный выдох в наклоне и планке.",
+      "mistakesRu": [
+        "Проваливать поясницу в планке."
+      ],
+      "restHintRu": "Без отдыха"
+    },
+    {
+      "id": "warmup_cat_stretch",
+      "nameRu": "Мягкое вытяжение спины (поза кошки)",
+      "category": "warmup",
+      "difficulty": "easy",
+      "movementPattern": "mobility",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Позвоночник",
+        "Широчайшие"
+      ],
+      "secondaryMuscles": [
+        "Плечи"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "warmup_spine",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/cat-stretch-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Встаньте на четвереньки, вытяните руки вперёд.",
+        "Опустите грудь к коврику, мягко раскрывая плечи.",
+        "Задержитесь на 20–30 секунд."
+      ],
+      "breathingRu": "Плавный глубокий вдох и выдох.",
+      "mistakesRu": [
+        "Резко тянуть поясницу."
+      ],
+      "restHintRu": "Без отдыха"
+    },
+    {
+      "id": "warmup_deep_squat_hold",
+      "nameRu": "Мобилизация таза в приседе с опорой",
+      "category": "warmup",
+      "difficulty": "easy",
+      "movementPattern": "mobility",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Тазобедренные суставы",
+        "Голеностоп"
+      ],
+      "secondaryMuscles": [
+        "Квадрицепсы"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "warmup_hips",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/deep-squat-hold-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Придерживаясь за стойку, опуститесь в комфортный присед.",
+        "Держите стопы полностью на полу, мягко разводя колени.",
+        "Посидите 15–20 секунд без боли."
+      ],
+      "breathingRu": "Спокойное дыхание.",
+      "mistakesRu": [
+        "Отрывать пятки от пола."
+      ],
+      "restHintRu": "Без отдыха"
+    },
+    {
+      "id": "warmup_cobra",
+      "nameRu": "Мягкая «кобра» (раскрытие груди)",
+      "category": "warmup",
+      "difficulty": "easy",
+      "movementPattern": "mobility",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Пресс",
+        "Грудной отдел"
+      ],
+      "secondaryMuscles": [
+        "Поясница"
+      ],
+      "contraindications": [
+        "back"
+      ],
+      "swapGroupId": "warmup_spine",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/cobra-stretch-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Лягте на живот, ладони под плечами.",
+        "Слегка приподнимите грудь на руках, не заламывая поясницу.",
+        "Удержите 15–20 секунд."
+      ],
+      "breathingRu": "Вдох на подъёме, спокойный выдох.",
+      "mistakesRu": [
+        "Запрокидывать голову."
+      ],
+      "restHintRu": "Без отдыха"
+    },
+    {
+      "id": "warmup_cross_shoulder",
+      "nameRu": "Протяжка руки перед грудью",
+      "category": "warmup",
+      "difficulty": "easy",
+      "movementPattern": "mobility",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Плечи",
+        "Задняя дельта"
+      ],
+      "secondaryMuscles": [
+        "Верх спины"
+      ],
+      "contraindications": [],
+      "swapGroupId": "warmup_shoulders",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/cross-body-shoulder-stretch-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Вытяните одну руку перед собой по диагонали.",
+        "Второй рукой мягко притяните её к груди.",
+        "Удержите по 15–20 секунд на каждую сторону."
+      ],
+      "breathingRu": "Ровное дыхание.",
+      "mistakesRu": [
+        "Тянуть плечо вверх к уху."
+      ],
+      "restHintRu": "Без отдыха"
+    },
+    {
+      "id": "bodyweight_squat",
+      "nameRu": "Приседание с собственным весом",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "squat",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Квадрицепсы",
+        "Ягодичные"
+      ],
+      "secondaryMuscles": [
+        "Кор"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "quad_press",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/bodyweight-squat-start.webp",
+        "source": "repdb",
+        "end": "exercises/bodyweight-squat-peak.webp"
+      },
+      "stepsRu": [
+        "Поставьте стопы на ширину плеч, носки чуть в стороны.",
+        "Отведите таз назад и вниз с прямой спиной.",
+        "Опираясь на всю стопу, плавно поднимитесь."
+      ],
+      "breathingRu": "Вдох вниз, выдох вверх.",
+      "mistakesRu": [
+        "Заваливать колени внутрь.",
+        "Отрывать пятки."
+      ],
+      "restHintRu": "1–1,5 мин по самочувствию"
+    },
+    {
+      "id": "box_squat",
+      "nameRu": "Приседание до опоры (скамья)",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "squat",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Квадрицепсы",
+        "Ягодичные"
+      ],
+      "secondaryMuscles": [
+        "Кор"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "quad_press",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/box-squat-start.webp",
+        "source": "repdb",
+        "end": "exercises/box-squat-peak.webp"
+      },
+      "stepsRu": [
+        "Встаньте спиной к скамье на расстоянии полушага.",
+        "Плавно опуститесь, мягко коснитесь тазом опоры.",
+        "Встаньте обратно без резкого толчка."
+      ],
+      "breathingRu": "Вдох при опускании, выдох на подъёме.",
+      "mistakesRu": [
+        "Плюхаться на скамью с ударом."
+      ],
+      "restHintRu": "1–1,5 мин по самочувствию"
+    },
+    {
+      "id": "sumo_squat_dumbbell",
+      "nameRu": "Приседание «сумо» с гантелью",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "squat",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "Ягодичные",
+        "Приводящие"
+      ],
+      "secondaryMuscles": [
+        "Квадрицепсы",
+        "Кор"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "quad_press",
+      "defaultStepKg": 2,
+      "media": {
+        "start": "exercises/db-sumo-squat-start.webp",
+        "source": "repdb",
+        "end": "exercises/db-sumo-squat-peak.webp"
+      },
+      "stepsRu": [
+        "Поставьте стопы широко, носки развёрнуты на 30–45°, гантель между ног.",
+        "С прямой спиной опуститесь вниз, направляя колени по носкам.",
+        "Выжмите себя вверх через пятки и середину стопы."
+      ],
+      "breathingRu": "Вдох вниз, выдох вверх.",
+      "mistakesRu": [
+        "Округлять поясницу.",
+        "Сводить колени внутрь."
+      ],
+      "restHintRu": "1,5–2 мин по самочувствию"
+    },
+    {
+      "id": "hack_squat_machine",
+      "nameRu": "Гакк-присед в тренажёре",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "squat",
+      "equipment": "leverage",
+      "primaryMuscles": [
+        "Квадрицепсы",
+        "Ягодичные"
+      ],
+      "secondaryMuscles": [
+        "Икроножные"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "quad_press",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/hack-squat-start.webp",
+        "source": "repdb",
+        "end": "exercises/hack-squat-peak.webp"
+      },
+      "stepsRu": [
+        "Плотно прижмите спину и плечи к подушкам, стопы на платформе.",
+        "Плавно опуститесь до комфортного угла в коленях.",
+        "Выжмите платформу, оставляя колени слегка мягкими."
+      ],
+      "breathingRu": "Вдох вниз, выдох на жиме.",
+      "mistakesRu": [
+        "Отрывать поясницу от спинки."
+      ],
+      "restHintRu": "1,5–2,5 мин по самочувствию"
+    },
+    {
+      "id": "smith_squat",
+      "nameRu": "Приседание в тренажёре Смита",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "squat",
+      "equipment": "leverage",
+      "primaryMuscles": [
+        "Квадрицепсы",
+        "Ягодичные"
+      ],
+      "secondaryMuscles": [
+        "Кор",
+        "Спина"
+      ],
+      "contraindications": [
+        "knees",
+        "back"
+      ],
+      "swapGroupId": "quad_press",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/smith-machine-squat-start.webp",
+        "source": "repdb",
+        "end": "exercises/smith-machine-squat-peak.webp"
+      },
+      "stepsRu": [
+        "Установите гриф на удобной высоте, стопы чуть впереди линии грифа.",
+        "Снимите фиксатор и плавно присядьте до комфортной глубины.",
+        "Ровно поднимитесь вверх."
+      ],
+      "breathingRu": "Вдох вниз, выдох вверх.",
+      "mistakesRu": [
+        "Округлять спину.",
+        "Ставить стопы слишком далеко назад."
+      ],
+      "restHintRu": "2 мин по самочувствию"
+    },
+    {
+      "id": "barbell_box_squat",
+      "nameRu": "Приседание со штангой до скамьи",
+      "category": "strength",
+      "difficulty": "hard",
+      "movementPattern": "squat",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "Квадрицепсы",
+        "Ягодичные"
+      ],
+      "secondaryMuscles": [
+        "Кор",
+        "Разгибатели спины"
+      ],
+      "contraindications": [
+        "knees",
+        "back"
+      ],
+      "swapGroupId": "quad_press",
+      "defaultStepKg": 2.5,
+      "media": {
+        "start": "exercises/barbell-box-squat-start.webp",
+        "source": "repdb",
+        "end": "exercises/barbell-box-squat-peak.webp"
+      },
+      "stepsRu": [
+        "Расположите гриф на верхней части спины, корпус напряжён.",
+        "Отведите таз назад, мягко коснитесь скамьи.",
+        "Уверенно встаньте, сохраняя прямую спину."
+      ],
+      "breathingRu": "Вдох с фиксацией корпуса наверху, выдох после прохождения тяжёлой точки.",
+      "mistakesRu": [
+        "Расслаблять спину на скамье."
+      ],
+      "restHintRu": "2–3 мин по самочувствию"
+    },
+    {
+      "id": "bulgarian_split_squat",
+      "nameRu": "Болгарский выпад (задняя нога на скамье)",
+      "category": "strength",
+      "difficulty": "hard",
+      "movementPattern": "lunge",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Ягодичные",
+        "Квадрицепсы"
+      ],
+      "secondaryMuscles": [
+        "Кор",
+        "Стабилизаторы таза"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "unilateral_leg",
+      "defaultStepKg": 2,
+      "media": {
+        "start": "exercises/bulgarian-split-squat-start.webp",
+        "source": "repdb",
+        "end": "exercises/bulgarian-split-squat-peak.webp"
+      },
+      "stepsRu": [
+        "Положите подъём задней стопы на невысокую скамью.",
+        "Опускайтесь плавно, сохраняя вес на передней стопе.",
+        "Оттолкнитесь пяткой передней ноги вверх."
+      ],
+      "breathingRu": "Вдох вниз, выдох вверх.",
+      "mistakesRu": [
+        "Сильно заваливать корпус вбок."
+      ],
+      "restHintRu": "1,5–2 мин по самочувствию"
+    },
+    {
+      "id": "dumbbell_lunge",
+      "nameRu": "Выпады с гантелями",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "lunge",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "Квадрицепсы",
+        "Ягодичные"
+      ],
+      "secondaryMuscles": [
+        "Кор",
+        "Хват"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "unilateral_leg",
+      "defaultStepKg": 2,
+      "media": {
+        "start": "exercises/db-lunge-start.webp",
+        "source": "repdb",
+        "end": "exercises/db-lunge-peak.webp"
+      },
+      "stepsRu": [
+        "Держите гантели вдоль тела, сделайте уверенный шаг.",
+        "Опуститесь так, чтобы оба колена стремились к 90°.",
+        "Вернитесь в стойку без потери баланса."
+      ],
+      "breathingRu": "Вдох на шаге вниз, выдох на подъёме.",
+      "mistakesRu": [
+        "Уводить переднее колено далеко внутрь."
+      ],
+      "restHintRu": "1,5–2 мин по самочувствию"
+    },
+    {
+      "id": "step_up_dumbbell",
+      "nameRu": "Зашагивание на платформу с гантелями",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "lunge",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "Ягодичные",
+        "Квадрицепсы"
+      ],
+      "secondaryMuscles": [
+        "Баланс",
+        "Кор"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "unilateral_leg",
+      "defaultStepKg": 2,
+      "media": {
+        "start": "exercises/db-step-up-to-balance-start.webp",
+        "source": "repdb",
+        "end": "exercises/db-step-up-to-balance-peak.webp"
+      },
+      "stepsRu": [
+        "Поставьте всю стопу на невысокую устойчивую тумбу.",
+        "Толкните себя вверх рабочей ногой (не пружиньте нижней).",
+        "Контролируемо опуститесь обратно."
+      ],
+      "breathingRu": "Выдох на подъёме, вдох при спуске.",
+      "mistakesRu": [
+        "Прыгать с нижней ноги."
+      ],
+      "restHintRu": "1,5 мин по самочувствию"
+    },
+    {
+      "id": "single_leg_press",
+      "nameRu": "Жим одной ногой в тренажёре",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "squat",
+      "equipment": "technogym_machine",
+      "primaryMuscles": [
+        "Квадрицепсы",
+        "Ягодичные"
+      ],
+      "secondaryMuscles": [
+        "Стабилизаторы таза"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "unilateral_leg",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/single-leg-press-start.webp",
+        "source": "repdb",
+        "end": "exercises/single-leg-press-peak.webp"
+      },
+      "stepsRu": [
+        "Сядьте ровно, поставьте одну стопу в центр платформы.",
+        "Плавно согните колено и выжмите вес без рывка.",
+        "Выполните равное число повторов на обе ноги."
+      ],
+      "breathingRu": "Выдох на жиме, вдох на возврате.",
+      "mistakesRu": [
+        "Скручивать таз в сторону."
+      ],
+      "restHintRu": "1,5 мин по самочувствию"
+    },
+    {
+      "id": "deadlift_barbell",
+      "nameRu": "Становая тяга со штангой",
+      "category": "strength",
+      "difficulty": "hard",
+      "movementPattern": "hinge",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "Ягодичные",
+        "Задняя поверхность бедра",
+        "Спина"
+      ],
+      "secondaryMuscles": [
+        "Кор",
+        "Хват"
+      ],
+      "contraindications": [
+        "back"
+      ],
+      "swapGroupId": "hinge_posterior",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/deadlift-start.webp",
+        "source": "repdb",
+        "end": "exercises/deadlift-peak.webp"
+      },
+      "stepsRu": [
+        "Поставьте стопы на ширину таза, гриф над серединой стопы.",
+        "Напрягите кор, спина нейтральная, опустите таз и возьмите гриф.",
+        "Поднимайте гриф близко к ногам, разгибая ноги и таз одновременно."
+      ],
+      "breathingRu": "Вдох и напряжение корпуса перед стартом, выдох вверху.",
+      "mistakesRu": [
+        "Округлять поясницу.",
+        "Уводить штангу далеко от голени."
+      ],
+      "restHintRu": "2–3 мин по самочувствию"
+    },
+    {
+      "id": "cable_glute_kickback",
+      "nameRu": "Отведение ноги назад в кроссовере",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "hinge",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "Ягодичные"
+      ],
+      "secondaryMuscles": [
+        "Задняя поверхность бедра"
+      ],
+      "contraindications": [],
+      "swapGroupId": "glute_hinge",
+      "defaultStepKg": 2.5,
+      "media": {
+        "start": "exercises/cable-kickback-start.webp",
+        "source": "repdb",
+        "end": "exercises/cable-kickback-peak.webp"
+      },
+      "stepsRu": [
+        "Наденьте манжету на щиколотку, держитесь за стойку.",
+        "Плавно отведите ногу назад, не прогибая поясницу.",
+        "Задержитесь на секунду и спокойно верните."
+      ],
+      "breathingRu": "Выдох на отведении, вдох при возврате.",
+      "mistakesRu": [
+        "Раскачивать поясницей вместо ягодиц."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "standing_calf_raise",
+      "nameRu": "Подъём на носки стоя",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "isolation",
+      "equipment": "technogym_machine",
+      "primaryMuscles": [
+        "Икроножные"
+      ],
+      "secondaryMuscles": [
+        "Голеностоп"
+      ],
+      "contraindications": [],
+      "swapGroupId": "calves",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/standing-calf-raise-start.webp",
+        "source": "repdb",
+        "end": "exercises/standing-calf-raise-peak.webp"
+      },
+      "stepsRu": [
+        "Встаньте подушечками стоп на платформу.",
+        "Плавно поднимитесь на носки до максимума.",
+        "Медленно опустите пятки чуть ниже уровня опоры."
+      ],
+      "breathingRu": "Выдох вверх, вдох вниз.",
+      "mistakesRu": [
+        "Пружинить быстро без контроля."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "seated_calf_raise",
+      "nameRu": "Подъём на носки сидя",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "isolation",
+      "equipment": "technogym_machine",
+      "primaryMuscles": [
+        "Камбаловидная мышца икры"
+      ],
+      "secondaryMuscles": [
+        "Голеностоп"
+      ],
+      "contraindications": [],
+      "swapGroupId": "calves",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/seated-calf-raise-start.webp",
+        "source": "repdb",
+        "end": "exercises/seated-calf-raise-peak.webp"
+      },
+      "stepsRu": [
+        "Отрегулируйте валик на бёдрах чуть выше колен.",
+        "Плавно поднимайте пятки вверх и опускайте вниз."
+      ],
+      "breathingRu": "Выдох вверх, вдох вниз.",
+      "mistakesRu": [
+        "Короткая рывковая амплитуда."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "assisted_pull_up",
+      "nameRu": "Подтягивания в гравитроне",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "pull_v",
+      "equipment": "technogym_machine",
+      "primaryMuscles": [
+        "Широчайшие"
+      ],
+      "secondaryMuscles": [
+        "Бицепс",
+        "Задние дельты"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "vertical_pull",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/assisted-pull-ups-start.webp",
+        "source": "repdb",
+        "end": "exercises/assisted-pull-ups-peak.webp"
+      },
+      "stepsRu": [
+        "Выберите большой вес противовеса для лёгкого старта.",
+        "Встаньте коленями на платформу, грудь направьте к перекладине.",
+        "Плавно подтянитесь вверх и медленно опуститесь."
+      ],
+      "breathingRu": "Выдох на подъёме, вдох при опускании.",
+      "mistakesRu": [
+        "Не разгибать руки внизу рывком.",
+        "Поднимать плечи к ушам."
+      ],
+      "restHintRu": "1,5–2 мин по самочувствию"
+    },
+    {
+      "id": "pull_up_classic",
+      "nameRu": "Подтягивания классические",
+      "category": "strength",
+      "difficulty": "hard",
+      "movementPattern": "pull_v",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Широчайшие",
+        "Спина"
+      ],
+      "secondaryMuscles": [
+        "Бицепс",
+        "Кор"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "vertical_pull",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/pull-up-start.webp",
+        "source": "repdb",
+        "end": "exercises/pull-up-peak.webp"
+      },
+      "stepsRu": [
+        "Возьмитесь за перекладину чуть шире плеч.",
+        "Опустите лопатки вниз и тяните грудь вверх к перекладине.",
+        "Контролируемо вернитесь в вис."
+      ],
+      "breathingRu": "Выдох вверх, вдох вниз.",
+      "mistakesRu": [
+        "Дёргать ногами (раскачка)."
+      ],
+      "restHintRu": "2–3 мин по самочувствию"
+    },
+    {
+      "id": "chin_up",
+      "nameRu": "Подтягивания обратным хватом",
+      "category": "strength",
+      "difficulty": "hard",
+      "movementPattern": "pull_v",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Широчайшие",
+        "Бицепс"
+      ],
+      "secondaryMuscles": [
+        "Кор"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "vertical_pull",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/chin-ups-start.webp",
+        "source": "repdb",
+        "end": "exercises/chin-ups-peak.webp"
+      },
+      "stepsRu": [
+        "Хват ладонями к себе на ширине плеч.",
+        "Плавно подтяните подбородок выше перекладины.",
+        "Медленно опуститесь вниз."
+      ],
+      "breathingRu": "Выдох вверх, вдох вниз.",
+      "mistakesRu": [
+        "Недоопускать плечи между повторами."
+      ],
+      "restHintRu": "2–3 мин по самочувствию"
+    },
+    {
+      "id": "close_grip_pulldown",
+      "nameRu": "Тяга верхнего блока узким хватом",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "pull_v",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "Широчайшие"
+      ],
+      "secondaryMuscles": [
+        "Бицепс",
+        "Середина спины"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "vertical_pull",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/close-grip-lat-pulldown-start.webp",
+        "source": "repdb",
+        "end": "exercises/close-grip-lat-pulldown-peak.webp"
+      },
+      "stepsRu": [
+        "Используйте узкую параллельную рукоять.",
+        "Тяните её к верху груди, сводя лопатки вниз.",
+        "Плавно верните руки вверх."
+      ],
+      "breathingRu": "Выдох на тяге, вдох на возврате.",
+      "mistakesRu": [
+        "Слишком сильно отклонять спину назад."
+      ],
+      "restHintRu": "1,5 мин по самочувствию"
+    },
+    {
+      "id": "wide_grip_cable_row",
+      "nameRu": "Тяга блока сидя широким хватом",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "pull_h",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "Середина спины",
+        "Задние дельты"
+      ],
+      "secondaryMuscles": [
+        "Широчайшие",
+        "Бицепс"
+      ],
+      "contraindications": [
+        "back"
+      ],
+      "swapGroupId": "horizontal_pull",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/wide-grip-seated-cable-row-start.webp",
+        "source": "repdb",
+        "end": "exercises/wide-grip-seated-cable-row-peak.webp"
+      },
+      "stepsRu": [
+        "Возьмите широкую рукоять, спина ровная.",
+        "Тяните к нижней части груди, разводя локти в стороны.",
+        "Задержите сведение лопаток на 1 секунду."
+      ],
+      "breathingRu": "Выдох к себе, вдох вперёд.",
+      "mistakesRu": [
+        "Сутулить плечи."
+      ],
+      "restHintRu": "1,5 мин по самочувствию"
+    },
+    {
+      "id": "bent_over_db_row",
+      "nameRu": "Тяга гантелей в наклоне",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "pull_h",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "Спина",
+        "Широчайшие"
+      ],
+      "secondaryMuscles": [
+        "Кор",
+        "Задние дельты"
+      ],
+      "contraindications": [
+        "back"
+      ],
+      "swapGroupId": "horizontal_pull",
+      "defaultStepKg": 2,
+      "media": {
+        "start": "exercises/bent-over-db-row-start.webp",
+        "source": "repdb",
+        "end": "exercises/bent-over-db-row-peak.webp"
+      },
+      "stepsRu": [
+        "Наклонитесь с ровной спиной примерно на 45°, колени мягкие.",
+        "Тяните гантели к низу живота, ведя локти назад.",
+        "Плавно опустите руки вниз."
+      ],
+      "breathingRu": "Выдох на тяге, вдох при опускании.",
+      "mistakesRu": [
+        "Округлять поясницу."
+      ],
+      "restHintRu": "1,5–2 мин по самочувствию"
+    },
+    {
+      "id": "barbell_row",
+      "nameRu": "Тяга штанги в наклоне",
+      "category": "strength",
+      "difficulty": "hard",
+      "movementPattern": "pull_h",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "Спина",
+        "Широчайшие",
+        "Ромбовидные"
+      ],
+      "secondaryMuscles": [
+        "Кор",
+        "Бицепс"
+      ],
+      "contraindications": [
+        "back"
+      ],
+      "swapGroupId": "horizontal_pull",
+      "defaultStepKg": 2.5,
+      "media": {
+        "start": "exercises/barbell-row-start.webp",
+        "source": "repdb",
+        "end": "exercises/barbell-row-peak.webp"
+      },
+      "stepsRu": [
+        "Удерживайте стабильный наклон корпуса с нейтральной спиной.",
+        "Тяните гриф к нижней части живота.",
+        "Контролируемо опускайте обратно."
+      ],
+      "breathingRu": "Выдох на тяге, вдох вниз.",
+      "mistakesRu": [
+        "Рывок поясницей."
+      ],
+      "restHintRu": "2–2,5 мин по самочувствию"
+    },
+    {
+      "id": "face_pull_cable",
+      "nameRu": "Тяга каната к лицу (осанка)",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "pull_h",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "Задние дельты",
+        "Внешние ротаторы"
+      ],
+      "secondaryMuscles": [
+        "Середина трапеции"
+      ],
+      "contraindications": [],
+      "swapGroupId": "posture_pull",
+      "defaultStepKg": 2.5,
+      "media": {
+        "start": "exercises/face-pull-start.webp",
+        "source": "repdb",
+        "end": "exercises/face-pull-peak.webp"
+      },
+      "stepsRu": [
+        "Установите блок на уровне лица, возьмите канат.",
+        "Тяните концы каната к вискам, разворачивая кисти наружу.",
+        "Сделайте паузу 1 секунду и плавно верните."
+      ],
+      "breathingRu": "Выдох к лицу, вдох вперёд.",
+      "mistakesRu": [
+        "Отклоняться назад всем весом."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "inverted_row",
+      "nameRu": "Австралийские подтягивания (низкий гриф)",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "pull_h",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Спина",
+        "Широчайшие"
+      ],
+      "secondaryMuscles": [
+        "Бицепс",
+        "Кор"
+      ],
+      "contraindications": [],
+      "swapGroupId": "horizontal_pull",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/inverted-row-start.webp",
+        "source": "repdb",
+        "end": "exercises/inverted-row-peak.webp"
+      },
+      "stepsRu": [
+        "Возьмитесь за невысокий гриф, тело прямое от головы до пяток.",
+        "Подтяните грудь к грифу, сводя лопатки.",
+        "Медленно опуститесь обратно."
+      ],
+      "breathingRu": "Выдох вверх, вдох вниз.",
+      "mistakesRu": [
+        "Проваливать таз вниз."
+      ],
+      "restHintRu": "1,5 мин по самочувствию"
+    },
+    {
+      "id": "cable_rear_delt_pull",
+      "nameRu": "Тяга гантелей на заднюю дельту",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "pull_h",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "Задние дельты"
+      ],
+      "secondaryMuscles": [
+        "Ромбовидные"
+      ],
+      "contraindications": [],
+      "swapGroupId": "posture_pull",
+      "defaultStepKg": 1,
+      "media": {
+        "start": "exercises/dumbbell-face-pull-start.webp",
+        "source": "repdb",
+        "end": "exercises/dumbbell-face-pull-peak.webp"
+      },
+      "stepsRu": [
+        "Лёгкий наклон вперёд с прямой спиной.",
+        "Поднимите локти в стороны, сводя лопатки.",
+        "Спокойно опустите гантели вниз."
+      ],
+      "breathingRu": "Выдох на подъёме, вдох при опускании.",
+      "mistakesRu": [
+        "Брать слишком тяжёлый вес."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "incline_push_up",
+      "nameRu": "Отжимания с опорой руками на скамью",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "push_h",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Грудные"
+      ],
+      "secondaryMuscles": [
+        "Трицепс",
+        "Кор"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "chest_press",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/incline-push-ups-start.webp",
+        "source": "repdb",
+        "end": "exercises/incline-push-ups-peak.webp"
+      },
+      "stepsRu": [
+        "Ладони на устойчивой скамье чуть шире плеч, тело прямое.",
+        "Плавно опустите грудь к опоре (локти ~45°).",
+        "Выжмите себя обратно."
+      ],
+      "breathingRu": "Вдох вниз, выдох вверх.",
+      "mistakesRu": [
+        "Прогибать поясницу."
+      ],
+      "restHintRu": "1–1,5 мин по самочувствию"
+    },
+    {
+      "id": "knee_push_up",
+      "nameRu": "Отжимания с колен",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "push_h",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Грудные"
+      ],
+      "secondaryMuscles": [
+        "Трицепс",
+        "Кор"
+      ],
+      "contraindications": [
+        "knees",
+        "shoulders"
+      ],
+      "swapGroupId": "chest_press",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/knee-push-ups-start.webp",
+        "source": "repdb",
+        "end": "exercises/knee-push-ups-peak.webp"
+      },
+      "stepsRu": [
+        "Опора на колени и ладони, прямая линия от колен до плеч.",
+        "Плавно опуститесь вниз и выжмите себя обратно."
+      ],
+      "breathingRu": "Вдох вниз, выдох вверх.",
+      "mistakesRu": [
+        "Оставлять таз высоко наверху."
+      ],
+      "restHintRu": "1–1,5 мин по самочувствию"
+    },
+    {
+      "id": "push_up_classic",
+      "nameRu": "Отжимания классические",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "push_h",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Грудные"
+      ],
+      "secondaryMuscles": [
+        "Трицепс",
+        "Передние дельты",
+        "Кор"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "chest_press",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/push-up-start.webp",
+        "source": "repdb",
+        "end": "exercises/push-up-peak.webp"
+      },
+      "stepsRu": [
+        "Тело в одну прямую линию, ладони чуть шире плеч.",
+        "Опустите грудь к полу с контролем и уверенно поднимитесь."
+      ],
+      "breathingRu": "Вдох вниз, выдох вверх.",
+      "mistakesRu": [
+        "Разводить локти строго в стороны."
+      ],
+      "restHintRu": "1,5 мин по самочувствию"
+    },
+    {
+      "id": "barbell_bench_press",
+      "nameRu": "Жим штанги лёжа",
+      "category": "strength",
+      "difficulty": "hard",
+      "movementPattern": "push_h",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "Грудные"
+      ],
+      "secondaryMuscles": [
+        "Трицепс",
+        "Передние дельты"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "chest_press",
+      "defaultStepKg": 2.5,
+      "media": {
+        "start": "exercises/bench-press-start.webp",
+        "source": "repdb",
+        "end": "exercises/bench-press-peak.webp"
+      },
+      "stepsRu": [
+        "Сведите лопатки на скамье, стопы плотно на полу.",
+        "Плавно опустите гриф к нижней части груди.",
+        "Уверенно выжмите вверх."
+      ],
+      "breathingRu": "Вдох вниз, выдох на подъёме.",
+      "mistakesRu": [
+        "Отрывать таз от скамьи.",
+        "Отбивать гриф от груди."
+      ],
+      "restHintRu": "2–3 мин по самочувствию"
+    },
+    {
+      "id": "incline_barbell_press",
+      "nameRu": "Жим штанги на наклонной скамье",
+      "category": "strength",
+      "difficulty": "hard",
+      "movementPattern": "push_h",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "Верх груди"
+      ],
+      "secondaryMuscles": [
+        "Передние дельты",
+        "Трицепс"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "chest_press",
+      "defaultStepKg": 2.5,
+      "media": {
+        "start": "exercises/incline-bench-press-start.webp",
+        "source": "repdb",
+        "end": "exercises/incline-bench-press-peak.webp"
+      },
+      "stepsRu": [
+        "Установите угол скамьи 30°.",
+        "Опустите гриф к верхней части груди и ровно выжмите."
+      ],
+      "breathingRu": "Вдох вниз, выдох вверх.",
+      "mistakesRu": [
+        "Ставить слишком крутой угол скамьи."
+      ],
+      "restHintRu": "2–3 мин по самочувствию"
+    },
+    {
+      "id": "cable_chest_fly",
+      "nameRu": "Сведение рук в кроссовере",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "isolation",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "Грудные"
+      ],
+      "secondaryMuscles": [
+        "Передние дельты"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "chest_fly",
+      "defaultStepKg": 2.5,
+      "media": {
+        "start": "exercises/cable-fly-start.webp",
+        "source": "repdb",
+        "end": "exercises/cable-fly-peak.webp"
+      },
+      "stepsRu": [
+        "Сделайте шаг вперёд, локти слегка согнуты.",
+        "Плавно сведите рукояти перед грудью.",
+        "Спокойно разведите обратно до натяжения."
+      ],
+      "breathingRu": "Выдох на сведении, вдох на раскрытии.",
+      "mistakesRu": [
+        "Дёргать корпусом вперёд."
+      ],
+      "restHintRu": "1–1,5 мин по самочувствию"
+    },
+    {
+      "id": "assisted_dips",
+      "nameRu": "Отжимания на брусьях в гравитроне",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "push_v",
+      "equipment": "technogym_machine",
+      "primaryMuscles": [
+        "Грудные",
+        "Трицепс"
+      ],
+      "secondaryMuscles": [
+        "Передние дельты"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "chest_press",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/assisted-dips-start.webp",
+        "source": "repdb",
+        "end": "exercises/assisted-dips-peak.webp"
+      },
+      "stepsRu": [
+        "Выберите комфортный противовес, держите плечи опущенными.",
+        "Опуститесь не ниже комфортного угла в плечах и выжмите себя вверх."
+      ],
+      "breathingRu": "Вдох вниз, выдох вверх.",
+      "mistakesRu": [
+        "Проваливаться слишком глубоко."
+      ],
+      "restHintRu": "1,5–2 мин по самочувствию"
+    },
+    {
+      "id": "dumbbell_shoulder_press",
+      "nameRu": "Жим гантелей сидя вверх",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "push_v",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "Передние и средние дельты"
+      ],
+      "secondaryMuscles": [
+        "Трицепс"
+      ],
+      "contraindications": [
+        "shoulders",
+        "neck"
+      ],
+      "swapGroupId": "shoulder_work",
+      "defaultStepKg": 2,
+      "media": {
+        "start": "exercises/dumbbell-shoulder-press-start.webp",
+        "source": "repdb",
+        "end": "exercises/dumbbell-shoulder-press-peak.webp"
+      },
+      "stepsRu": [
+        "Сядьте с опорой спины, гантели на уровне ушей.",
+        "Плавно выжмите вверх над плечами.",
+        "Медленно опустите обратно."
+      ],
+      "breathingRu": "Выдох вверх, вдох вниз.",
+      "mistakesRu": [
+        "Сильно прогибать поясницу."
+      ],
+      "restHintRu": "1,5 мин по самочувствию"
+    },
+    {
+      "id": "arnold_press",
+      "nameRu": "Жим Арнольда с гантелями",
+      "category": "strength",
+      "difficulty": "hard",
+      "movementPattern": "push_v",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "Дельты (все пучки)"
+      ],
+      "secondaryMuscles": [
+        "Трицепс"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "shoulder_work",
+      "defaultStepKg": 2,
+      "media": {
+        "start": "exercises/arnold-press-start.webp",
+        "source": "repdb",
+        "end": "exercises/arnold-press-peak.webp"
+      },
+      "stepsRu": [
+        "Начните с гантелями перед грудью (ладони к себе).",
+        "Поднимая вверх, плавно разворачивайте ладони вперёд.",
+        "На спуске разверните обратно."
+      ],
+      "breathingRu": "Выдох вверх, вдох вниз.",
+      "mistakesRu": [
+        "Делать рывок спиной."
+      ],
+      "restHintRu": "1,5–2 мин по самочувствию"
+    },
+    {
+      "id": "cable_lateral_raise",
+      "nameRu": "Отведение руки в сторону на блоке",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "isolation",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "Средние дельты"
+      ],
+      "secondaryMuscles": [
+        "Трапеции"
+      ],
+      "contraindications": [],
+      "swapGroupId": "shoulder_work",
+      "defaultStepKg": 1.25,
+      "media": {
+        "start": "exercises/cable-lateral-raise-start.webp",
+        "source": "repdb",
+        "end": "exercises/cable-lateral-raise-peak.webp"
+      },
+      "stepsRu": [
+        "Встаньте боком к нижнему блоку.",
+        "Плавно поднимите руку в сторону до линии плеча.",
+        "Медленно опустите, сохраняя натяжение."
+      ],
+      "breathingRu": "Выдох вверх, вдох вниз.",
+      "mistakesRu": [
+        "Поднимать руку рывком."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "cable_front_raise",
+      "nameRu": "Подъём рук перед собой на блоке",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "isolation",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "Передние дельты"
+      ],
+      "secondaryMuscles": [
+        "Кор"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "shoulder_work",
+      "defaultStepKg": 2.5,
+      "media": {
+        "start": "exercises/cable-front-raise-start.webp",
+        "source": "repdb",
+        "end": "exercises/cable-front-raise-peak.webp"
+      },
+      "stepsRu": [
+        "Стойка ровная, лёгкий наклон вперёд не нужен.",
+        "Поднимите рукоять перед собой до уровня плеч.",
+        "Плавно опустите."
+      ],
+      "breathingRu": "Выдох вверх, вдох вниз.",
+      "mistakesRu": [
+        "Раскачивать спину."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "rear_delt_row_barbell",
+      "nameRu": "Тяга на задние дельты и верх спины",
+      "category": "strength",
+      "difficulty": "hard",
+      "movementPattern": "pull_h",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "Задние дельты",
+        "Верх спины"
+      ],
+      "secondaryMuscles": [
+        "Трапеции"
+      ],
+      "contraindications": [
+        "back"
+      ],
+      "swapGroupId": "posture_pull",
+      "defaultStepKg": 2.5,
+      "media": {
+        "start": "exercises/barbell-rear-delt-row-start.webp",
+        "source": "repdb",
+        "end": "exercises/barbell-rear-delt-row-peak.webp"
+      },
+      "stepsRu": [
+        "Встаньте в уверенный наклон, хват шире плеч.",
+        "Тяните гриф к груди, разводя локти в стороны."
+      ],
+      "breathingRu": "Выдох на тяге, вдох вниз.",
+      "mistakesRu": [
+        "Округлять спину."
+      ],
+      "restHintRu": "1,5–2 мин по самочувствию"
+    },
+    {
+      "id": "db_shrug",
+      "nameRu": "Шраги с гантелями (трапеции)",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "isolation",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "Трапеции"
+      ],
+      "secondaryMuscles": [
+        "Хват"
+      ],
+      "contraindications": [
+        "neck"
+      ],
+      "swapGroupId": "posture_pull",
+      "defaultStepKg": 2,
+      "media": {
+        "start": "exercises/db-shrug-start.webp",
+        "source": "repdb",
+        "end": "exercises/db-shrug-peak.webp"
+      },
+      "stepsRu": [
+        "Держите гантели вдоль бёдер, шея расслаблена.",
+        "Плавно поднимите плечи вверх и на 1 секунду зафиксируйте.",
+        "Медленно опустите."
+      ],
+      "breathingRu": "Выдох вверх, вдох вниз.",
+      "mistakesRu": [
+        "Крутить плечами по кругу."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "cable_bicep_curl",
+      "nameRu": "Сгибание рук на нижнем блоке",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "isolation",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "Бицепс"
+      ],
+      "secondaryMuscles": [
+        "Предплечья"
+      ],
+      "contraindications": [],
+      "swapGroupId": "arms_iso",
+      "defaultStepKg": 2.5,
+      "media": {
+        "start": "exercises/cable-curl-start.webp",
+        "source": "repdb",
+        "end": "exercises/cable-curl-peak.webp"
+      },
+      "stepsRu": [
+        "Локти прижаты к корпусу.",
+        "Плавно согните руки вверх и медленно верните вниз."
+      ],
+      "breathingRu": "Выдох вверх, вдох вниз.",
+      "mistakesRu": [
+        "Помогать поясницей."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "barbell_curl",
+      "nameRu": "Сгибание рук со штангой",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "isolation",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "Бицепс"
+      ],
+      "secondaryMuscles": [
+        "Предплечья"
+      ],
+      "contraindications": [],
+      "swapGroupId": "arms_iso",
+      "defaultStepKg": 2.5,
+      "media": {
+        "start": "exercises/barbell-curl-start.webp",
+        "source": "repdb",
+        "end": "exercises/barbell-curl-peak.webp"
+      },
+      "stepsRu": [
+        "Хват на ширине плеч, корпус неподвижен.",
+        "Плавно поднимите гриф к груди и спокойно опустите."
+      ],
+      "breathingRu": "Выдох вверх, вдох вниз.",
+      "mistakesRu": [
+        "Раскачивать тело."
+      ],
+      "restHintRu": "1–1,5 мин по самочувствию"
+    },
+    {
+      "id": "cable_hammer_curl",
+      "nameRu": "«Молотки» на нижнем блоке (канат)",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "isolation",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "Бицепс",
+        "Плечевая мышца"
+      ],
+      "secondaryMuscles": [
+        "Предплечья"
+      ],
+      "contraindications": [],
+      "swapGroupId": "arms_iso",
+      "defaultStepKg": 2.5,
+      "media": {
+        "start": "exercises/cable-hammer-curl-start.webp",
+        "source": "repdb",
+        "end": "exercises/cable-hammer-curl-peak.webp"
+      },
+      "stepsRu": [
+        "Держите канат нейтральным хватом (ладони друг к другу).",
+        "Сгибайте руки, фиксируя локти у боков."
+      ],
+      "breathingRu": "Выдох вверх, вдох вниз.",
+      "mistakesRu": [
+        "Уводить локти назад."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "concentration_curl",
+      "nameRu": "Концентрированное сгибание сидя",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "isolation",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "Бицепс"
+      ],
+      "secondaryMuscles": [],
+      "contraindications": [],
+      "swapGroupId": "arms_iso",
+      "defaultStepKg": 1,
+      "media": {
+        "start": "exercises/concentration-curl-start.webp",
+        "source": "repdb",
+        "end": "exercises/concentration-curl-peak.webp"
+      },
+      "stepsRu": [
+        "Сядьте на скамью, уприте локоть во внутреннюю часть бедра.",
+        "Плавно поднимите гантель к плечу и медленно опустите."
+      ],
+      "breathingRu": "Выдох вверх, вдох вниз.",
+      "mistakesRu": [
+        "Поворачивать плечо рывком."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "overhead_tricep_cable",
+      "nameRu": "Разгибание на трицепс из-за головы (блок)",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "isolation",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "Трицепс"
+      ],
+      "secondaryMuscles": [
+        "Кор"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "arms_iso",
+      "defaultStepKg": 2.5,
+      "media": {
+        "start": "exercises/cable-overhead-tricep-extension-start.webp",
+        "source": "repdb",
+        "end": "exercises/cable-overhead-tricep-extension-peak.webp"
+      },
+      "stepsRu": [
+        "Встаньте спиной к блоку, локти направлены вперёд-вверх.",
+        "Плавно разогните руки над головой и верните назад."
+      ],
+      "breathingRu": "Выдох на разгибании, вдох при сгибании.",
+      "mistakesRu": [
+        "Прогибать поясницу."
+      ],
+      "restHintRu": "1–1,5 мин по самочувствию"
+    },
+    {
+      "id": "bench_dips",
+      "nameRu": "Обратные отжимания от скамьи",
+      "category": "strength",
+      "difficulty": "easy",
+      "movementPattern": "push_h",
+      "equipment": "bench",
+      "primaryMuscles": [
+        "Трицепс"
+      ],
+      "secondaryMuscles": [
+        "Передние дельты"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "arms_iso",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/bench-dips-start.webp",
+        "source": "repdb",
+        "end": "exercises/bench-dips-peak.webp"
+      },
+      "stepsRu": [
+        "Обопритесь ладонями о край скамьи, спина близко к ней.",
+        "Опуститесь неглубоко (до ~90° в локтях) и выжмите вверх."
+      ],
+      "breathingRu": "Вдох вниз, выдох вверх.",
+      "mistakesRu": [
+        "Опускаться слишком глубоко (дискомфорт в плечах)."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "suitcase_carry",
+      "nameRu": "Прогулка «чемодан» с гантелью",
+      "category": "strength",
+      "difficulty": "medium",
+      "movementPattern": "core",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "Кор (косые мышцы)",
+        "Хват"
+      ],
+      "secondaryMuscles": [
+        "Ягодичные",
+        "Плечи"
+      ],
+      "contraindications": [
+        "back"
+      ],
+      "swapGroupId": "core_stability",
+      "defaultStepKg": 2,
+      "media": {
+        "start": "exercises/suitcase-carry-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Возьмите гантель в одну руку, встаньте идеально ровно.",
+        "Пройдите 20–30 шагов без наклона корпуса вбок, затем смените руку."
+      ],
+      "breathingRu": "Спокойное ровное дыхание.",
+      "mistakesRu": [
+        "Перекашиваться в сторону гантели."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "machine_seated_crunch",
+      "nameRu": "Скручивания сидя в тренажёре ABS",
+      "category": "core",
+      "difficulty": "easy",
+      "movementPattern": "core",
+      "equipment": "technogym_machine",
+      "primaryMuscles": [
+        "Прямая мышца живота"
+      ],
+      "secondaryMuscles": [
+        "Косые мышцы"
+      ],
+      "contraindications": [
+        "back"
+      ],
+      "swapGroupId": "core_flexion",
+      "defaultStepKg": 5,
+      "media": {
+        "start": "exercises/machine-seated-crunch-start.webp",
+        "source": "repdb",
+        "end": "exercises/machine-seated-crunch-peak.webp"
+      },
+      "stepsRu": [
+        "Сядьте ровно в тренажёр, подберите лёгкий вес.",
+        "Мягко скрутите корпус вперёд, напрягая пресс.",
+        "Плавно вернитесь в старт."
+      ],
+      "breathingRu": "Выдох на скручивании, вдох при возврате.",
+      "mistakesRu": [
+        "Тянуть рычаг руками."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "cable_pallof_press",
+      "nameRu": "Жим Паллофа на блоке (анти-ротация)",
+      "category": "core",
+      "difficulty": "easy",
+      "movementPattern": "core",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "Глубокий кор",
+        "Косые мышцы"
+      ],
+      "secondaryMuscles": [
+        "Ягодичные",
+        "Плечи"
+      ],
+      "contraindications": [],
+      "swapGroupId": "core_stability",
+      "defaultStepKg": 2.5,
+      "media": {
+        "start": "exercises/cable-pallof-press-start.webp",
+        "source": "repdb",
+        "end": "exercises/cable-pallof-press-peak.webp"
+      },
+      "stepsRu": [
+        "Встаньте боком к блоку на уровне груди, держите рукоять двумя руками.",
+        "Выжмите руки прямо перед собой, не давая тросу развернуть корпус.",
+        "Задержитесь на 2 секунды и верните к груди."
+      ],
+      "breathingRu": "Выдох на жиме вперёд, вдох при возврате.",
+      "mistakesRu": [
+        "Поворачивать плечи или таз к блоку."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "bicycle_crunch",
+      "nameRu": "«Велосипед» (контролируемый)",
+      "category": "core",
+      "difficulty": "medium",
+      "movementPattern": "core",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Косые и прямая мышцы живота"
+      ],
+      "secondaryMuscles": [
+        "Сгибатели бедра"
+      ],
+      "contraindications": [
+        "back",
+        "neck"
+      ],
+      "swapGroupId": "core_flexion",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/bicycle-crunch-start.webp",
+        "source": "repdb",
+        "end": "exercises/bicycle-crunch-peak.webp"
+      },
+      "stepsRu": [
+        "Лягте на спину, поясница прижата к полу.",
+        "Медленно тяните противоположное плечо к колену (не шею).",
+        "Двигайтесь плавно без спешки."
+      ],
+      "breathingRu": "Выдох на каждом скручивании.",
+      "mistakesRu": [
+        "Тянуть голову руками."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "lying_leg_raise",
+      "nameRu": "Подъём ног лёжа на спине",
+      "category": "core",
+      "difficulty": "medium",
+      "movementPattern": "core",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Нижняя часть пресса"
+      ],
+      "secondaryMuscles": [
+        "Сгибатели бедра"
+      ],
+      "contraindications": [
+        "back"
+      ],
+      "swapGroupId": "core_flexion",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/lying-leg-raise-start.webp",
+        "source": "repdb",
+        "end": "exercises/lying-leg-raise-peak.webp"
+      },
+      "stepsRu": [
+        "Лягте на спину, поясница мягко прижата к коврику.",
+        "Медленно поднимите ноги вверх и плавно опустите до удобного угла."
+      ],
+      "breathingRu": "Выдох на подъёме, вдох при опускании.",
+      "mistakesRu": [
+        "Отрывать поясницу от пола."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "captains_chair_knee_raise",
+      "nameRu": "Подъём коленей в упоре на предплечья",
+      "category": "core",
+      "difficulty": "medium",
+      "movementPattern": "core",
+      "equipment": "leverage",
+      "primaryMuscles": [
+        "Пресс",
+        "Кор"
+      ],
+      "secondaryMuscles": [
+        "Плечи"
+      ],
+      "contraindications": [
+        "back",
+        "shoulders"
+      ],
+      "swapGroupId": "core_flexion",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/captains-chair-knee-raise-start.webp",
+        "source": "repdb",
+        "end": "exercises/captains-chair-knee-raise-peak.webp"
+      },
+      "stepsRu": [
+        "Прижмите спину к подушке, предплечья на опорах.",
+        "Плавно подтяните колени к груди, слегка подкручивая таз.",
+        "Медленно опустите ноги."
+      ],
+      "breathingRu": "Выдох вверх, вдох вниз.",
+      "mistakesRu": [
+        "Раскачиваться маятником."
+      ],
+      "restHintRu": "1 мин по самочувствию"
+    },
+    {
+      "id": "hanging_leg_raise",
+      "nameRu": "Подъём ног в висе",
+      "category": "core",
+      "difficulty": "hard",
+      "movementPattern": "core",
+      "equipment": "bodyweight",
+      "primaryMuscles": [
+        "Пресс",
+        "Кор"
+      ],
+      "secondaryMuscles": [
+        "Хват",
+        "Сгибатели бедра"
+      ],
+      "contraindications": [
+        "back",
+        "shoulders"
+      ],
+      "swapGroupId": "core_flexion",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/hanging-leg-raise-start.webp",
+        "source": "repdb",
+        "end": "exercises/hanging-leg-raise-peak.webp"
+      },
+      "stepsRu": [
+        "Повисните на перекладине без раскачки.",
+        "Плавно поднимите ноги (прямые или слегка согнутые) к горизонту или выше.",
+        "Контролируемо опустите."
+      ],
+      "breathingRu": "Выдох на подъёме, вдох вниз.",
+      "mistakesRu": [
+        "Бросать ноги вниз с раскачкой."
+      ],
+      "restHintRu": "1,5 мин по самочувствию"
+    },
+    {
+      "id": "cooldown_glute_figure4",
+      "nameRu": "Растяжка ягодиц («четвёрка» с опорой)",
+      "category": "cooldown",
+      "difficulty": "easy",
+      "movementPattern": "stretch",
+      "equipment": "bench",
+      "primaryMuscles": [
+        "Ягодичные",
+        "Грушевидная мышца"
+      ],
+      "secondaryMuscles": [
+        "Поясница"
+      ],
+      "contraindications": [
+        "knees"
+      ],
+      "swapGroupId": "stretch_lower",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/bench-figure-4-glute-stretch-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Сядьте или обопритесь, положите щиколотку одной ноги на колено другой.",
+        "С прямой спиной слегка наклонитесь вперёд до мягкого растяжения.",
+        "Удержите 20–30 секунд на каждую сторону."
+      ],
+      "breathingRu": "Спокойный длинный выдох.",
+      "mistakesRu": [
+        "Давить с силой на колено."
+      ],
+      "restHintRu": "Без отдыха"
+    },
+    {
+      "id": "cooldown_lat_stretch",
+      "nameRu": "Вытяжение спины и плеч с опорой",
+      "category": "cooldown",
+      "difficulty": "easy",
+      "movementPattern": "stretch",
+      "equipment": "bench",
+      "primaryMuscles": [
+        "Широчайшие",
+        "Грудной отдел"
+      ],
+      "secondaryMuscles": [
+        "Плечи"
+      ],
+      "contraindications": [
+        "shoulders"
+      ],
+      "swapGroupId": "stretch_upper",
+      "defaultStepKg": 0,
+      "media": {
+        "start": "exercises/bench-lat-stretch-main.webp",
+        "source": "repdb"
+      },
+      "stepsRu": [
+        "Обопритесь предплечьями или ладонями о скамью, отведите таз назад.",
+        "Мягко опустите грудь вниз до приятного вытяжения.",
+        "Удержите 20–30 секунд."
+      ],
+      "breathingRu": "Глубокий вдох в рёбра и спокойный выдох.",
+      "mistakesRu": [
+        "Терпеть резкую боль в плече."
+      ],
+      "restHintRu": "Без отдыха"
+    }
+  ]
+}

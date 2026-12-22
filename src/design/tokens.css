@@ -1,0 +1,98 @@
+/* Адаптация дизайн-системы church-design для PWA «Персональный тренер».
+   Тёмная тема по умолчанию, светлая — [data-theme="light"].
+   Шрифт Onest подключён ЛОКАЛЬНО из public/fonts/ (100% офлайн, без CDN). */
+
+@font-face {
+  font-family: "Onest";
+  src: url("../assets/fonts/Onest-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Onest";
+  src: url("../assets/fonts/Onest-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Onest";
+  src: url("../assets/fonts/Onest-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --surface-100: #0e0c0b;
+  --surface-200: #1a1613;
+  --surface-300: #26201c;
+  --brown: #4a3322;
+  --ink: #f6f1ea;
+  --ink-muted: #b5aa9d;
+  --gold: #c9974a;
+  --gold-soft: rgba(201, 151, 74, 0.16);
+  --on-gold: #0e0c0b;
+  --sky: #8cc8ee;
+  --sky-soft: rgba(140, 200, 238, 0.14);
+  --on-sky: #0e0c0b;
+  --red: #e0453a;
+  --red-soft: rgba(224, 69, 58, 0.16);
+  --on-red: #0e0c0b;
+  --success: #5fb37a;
+  --success-soft: rgba(95, 179, 122, 0.16);
+  --on-success: #0e0c0b;
+  --line: rgba(181, 170, 157, 0.22);
+  --line-strong: rgba(181, 170, 157, 0.38);
+  --nav-bg: rgba(26, 22, 19, 0.92);
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.28);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --surface-100: #fbf8f3;
+  --surface-200: #f1ebe2;
+  --surface-300: #e7dfd3;
+  --brown: #d9c3a5;
+  --ink: #1a1613;
+  --ink-muted: #5e544a;
+  --gold: #8a5a1c;
+  --gold-soft: rgba(138, 90, 28, 0.12);
+  --on-gold: #ffffff;
+  --sky: #1f6f9f;
+  --sky-soft: rgba(31, 111, 159, 0.12);
+  --on-sky: #ffffff;
+  --red: #b3261e;
+  --red-soft: rgba(179, 38, 30, 0.12);
+  --on-red: #ffffff;
+  --success: #2d7a49;
+  --success-soft: rgba(45, 122, 73, 0.12);
+  --on-success: #ffffff;
+  --line: rgba(94, 84, 74, 0.2);
+  --line-strong: rgba(94, 84, 74, 0.36);
+  --nav-bg: rgba(241, 235, 226, 0.94);
+  --shadow-card: 0 6px 20px rgba(26, 22, 19, 0.08);
+}
+
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 48px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --font-sans: "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --tap-min: 48px;
+  --nav-height: 68px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
